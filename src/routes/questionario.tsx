@@ -160,7 +160,7 @@ export default function QuestionarioPage() {
           <SectionHead eyebrow="Amostra Científica" title="Resultados na escola CEAMO." lead="Confira o panorama geral e a percepção dos estudantes que já participaram da nossa pesquisa de campo." />
           <Reveal>
             <div className="card" style={{ padding: 24 }}>
-              <img src="/src/assets/image.png" alt="Resultado do questionário" style={{ width: "100%", borderRadius: 12 }} />
+              <img src="https://i.imgur.com/f1qD4Ce.png" alt="Resultado do questionário" style={{ width: "100%", borderRadius: 12 }} />
             </div>
           </Reveal>
         </div>

@@ -101,7 +101,7 @@ export default function EsquizofreniaPage() {
         <div className="container">
           <SectionHead eyebrow="Alterações cerebrais" title="Anatomia das alterações." lead="Comparação entre exames de ressonância magnética." />
           <div className="card" style={{ padding: 24 }}>
-            <img src="/src/assets/image2.png" alt="Comparação entre exames de ressonância magnética" style={{ width: "100%", borderRadius: 12 }} />
+            <img src="https://i.imgur.com/4s5891L.png" alt="Comparação entre exames de ressonância magnética" style={{ width: "100%", borderRadius: 12 }} />
             <p style={{ marginTop: 24, fontSize: 15, color: "var(--text-dim)", lineHeight: 1.6 }}>
               Estudos indicam que pacientes com esquizofrenia frequentemente apresentam aumento dos ventrículos cerebrais e redução do volume de algumas regiões cerebrais quando comparados a indivíduos sem o transtorno.
             </p>
