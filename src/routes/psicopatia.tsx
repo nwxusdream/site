@@ -118,7 +118,7 @@ export default function PsicopatiaPage() {
         <div className="container">
           <SectionHead eyebrow="Alterações cerebrais" title="O cérebro do traço antissocial." lead="Estudos de neuroimagem em psicopatia." />
           <div className="card" style={{ padding: 24 }}>
-            <img src="/src/assets/image1.png" alt="Estudos de neuroimagem em psicopatia" style={{ width: "100%", borderRadius: 12 }} />
+            <img src="https://i.imgur.com/mWEUc3e.png" alt="Estudos de neuroimagem em psicopatia" style={{ width: "100%", borderRadius: 12 }} />
             <p style={{ marginTop: 24, fontSize: 15, color: "var(--text-dim)", lineHeight: 1.6 }}>
               Imagem ilustrativa de estudos de neuroimagem em psicopatia. Pesquisas sugerem diferenças em regiões relacionadas ao processamento emocional e ao controle de impulsos, como a amígdala e o córtex pré-frontal. Entretanto, não existe um padrão único de imagem capaz de diagnosticar psicopatia de forma definitiva.
             </p>
